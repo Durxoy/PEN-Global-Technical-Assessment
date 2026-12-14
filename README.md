@@ -1,4 +1,4 @@
-# SauceDemo checkout tests (Cypress)
+# checkout tests (Cypress)
 JavaScript + Cypress, using the Page Object Model.
 
 ## Requirements
